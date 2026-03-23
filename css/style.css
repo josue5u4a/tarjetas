@@ -1,0 +1,36 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: greenyellow;
+}
+
+.tarjeta {
+    display: flex; 
+    background: white;
+    width: 500px;
+    margin: 20px auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tarjeta img {
+    width: 150px;
+    height: auto;
+}
+
+.contenido {
+    padding: 15px;
+}
+
+.contenido h3 {
+    margin: 0;
+}
+
+.contenido p {
+    font-size: 14px;
+}
